@@ -1,0 +1,6 @@
+*.xlsm binary
+*.png binary
+*.bas text eol=crlf
+*.vba text eol=crlf
+*.md text eol=lf
+LICENSE text eol=lf
