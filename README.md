@@ -6,16 +6,18 @@
 
 **A retro first-person shooter inside Microsoft Excel**
 
-[![Excel for Windows](https://img.shields.io/badge/Excel-Windows-217346?style=flat-square)](DOOM_Excel.xlsm)
+[![Excel for Windows](https://img.shields.io/badge/Excel-Windows-217346?style=flat-square)](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/DOOM_Excel.xlsm)
 [![VBA + GDI](https://img.shields.io/badge/VBA-Win32%20GDI-384862?style=flat-square)](src/Engine.bas)
 [![320 x 200](https://img.shields.io/badge/320%C3%97200-raycasting-c54221?style=flat-square)](src/Engine.bas#L250)
 [![MIT + NO CLAUDE](https://img.shields.io/badge/License-MITNC--1.0-b2202a?style=flat-square)](LICENSE)
 
-**[⬇️ Download the game (.xlsm)](https://github.com/0bYeb4t0r/hell-station-excel/raw/refs/heads/main/DOOM_Excel.xlsm)** &nbsp;·&nbsp; [Engine source](src/Engine.bas) &nbsp;·&nbsp; [Title screen](screenshots/menu.png)
+**[⬇️ Download the game (.xlsm)](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/DOOM_Excel.xlsm)** &nbsp;·&nbsp; [📦 ZIP + guide](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/HELL-STATION.zip) &nbsp;·&nbsp; [All releases](https://github.com/0bYeb4t0r/hell-station-excel/releases)
 
 <img src="screenshots/gameplay.png" alt="Firing a shotgun in Berth 01 with the Excel ribbon and game HUD visible" width="100%">
 
 **One deck · 59 enemies · Two weapons · One secret room**
+
+[Title screen](screenshots/menu.png) · [Engine source](src/Engine.bas)
 
 </div>
 
@@ -23,7 +25,7 @@ Deck 01 has gone silent. Clawed creatures and armed robots stand between you and
 
 ## 🚀 Quick start
 
-1. Download [DOOM_Excel.xlsm](DOOM_Excel.xlsm) and open it in **desktop Excel for Windows with VBA7**.
+1. Download [DOOM_Excel.xlsm](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/DOOM_Excel.xlsm) and open it in **desktop Excel for Windows with VBA7**.
 2. The game runs VBA macros. Review the [source](src/) and allow macros only if you trust the workbook and your organization permits it.
 3. Click **PLAY**. Press **M** for mouse look. Arrow keys turn the camera by default.
 

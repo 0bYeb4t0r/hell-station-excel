@@ -6,16 +6,18 @@
 
 **Ретро-шутер от первого лица прямо в Microsoft Excel**
 
-[![Excel for Windows](https://img.shields.io/badge/Excel-Windows-217346?style=flat-square)](DOOM_Excel.xlsm)
+[![Excel for Windows](https://img.shields.io/badge/Excel-Windows-217346?style=flat-square)](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/DOOM_Excel.xlsm)
 [![VBA + GDI](https://img.shields.io/badge/VBA-Win32%20GDI-384862?style=flat-square)](src/Engine.bas)
 [![320 x 200](https://img.shields.io/badge/320%C3%97200-raycasting-c54221?style=flat-square)](src/Engine.bas#L250)
 [![MIT + NO CLAUDE](https://img.shields.io/badge/License-MITNC--1.0-b2202a?style=flat-square)](LICENSE)
 
-**[⬇️ Скачать игру (.xlsm)](https://github.com/0bYeb4t0r/hell-station-excel/raw/refs/heads/main/DOOM_Excel.xlsm)** &nbsp;·&nbsp; [Код движка](src/Engine.bas) &nbsp;·&nbsp; [Главное меню](screenshots/menu.png)
+**[⬇️ Скачать игру (.xlsm)](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/DOOM_Excel.xlsm)** &nbsp;·&nbsp; [📦 ZIP + инструкция](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/HELL-STATION.zip) &nbsp;·&nbsp; [Все версии](https://github.com/0bYeb4t0r/hell-station-excel/releases)
 
 <img src="screenshots/gameplay.png" alt="Выстрел из дробовика в стартовом отсеке. Видны лента Excel и игровая панель" width="100%">
 
 **Одна палуба · 59 противников · Два вида оружия · Одна секретная комната**
+
+[Главное меню](screenshots/menu.png) · [Код движка](src/Engine.bas)
 
 </div>
 
@@ -23,7 +25,7 @@
 
 ## 🚀 Как запустить
 
-1. Скачайте [DOOM_Excel.xlsm](DOOM_Excel.xlsm) и откройте книгу в **настольном Excel для Windows с VBA7**.
+1. Скачайте [DOOM_Excel.xlsm](https://github.com/0bYeb4t0r/hell-station-excel/releases/latest/download/DOOM_Excel.xlsm) и откройте книгу в **настольном Excel для Windows с VBA7**.
 2. Игра использует макросы. Разрешайте их только для проверенной книги, если это допускают правила вашей организации. [Код макросов](src/) доступен для просмотра.
 3. Нажмите **PLAY**. Для поворота мышью нажмите **M**. По умолчанию камера поворачивается стрелками.
 
