@@ -1,0 +1,49 @@
+HELL STATION  •  v1.0.0
+Александр Стёпин (0bYeb4t0r)
+https://github.com/0bYeb4t0r/hell-station-excel
+
+РУССКИЙ
+
+1. Распакуйте архив и откройте DOOM_Excel.xlsm в настольном Excel
+   для Windows с VBA7. Все ресурсы уже внутри книги.
+2. Для игры нужны макросы VBA. Разрешайте их только для проверенной
+   книги и только если это допускают правила вашей организации.
+3. Нажмите PLAY. По умолчанию камера поворачивается стрелками.
+   Нажмите M, чтобы включить поворот мышью.
+
+W A S D     Движение                 Shift      Бег
+ЛКМ / Ctrl  Огонь                    1 / 2      Пистолет / дробовик
+E           Открыть дверь            Tab        Карта и цель
+Esc         Пауза                    Enter      Продолжить
+F           Звук                     F3         Счётчик FPS
+
+Подсказка. В отсеке Coolant ищите золотую ключ-карту.
+Зелёные бочки безвредны, но жидкость на полу отнимает здоровье.
+
+Инструкция и карта
+https://github.com/0bYeb4t0r/hell-station-excel/blob/v1.0.0/README.ru.md
+
+ENGLISH
+
+1. Extract the ZIP and open DOOM_Excel.xlsm in desktop Excel for
+   Windows with VBA7. All game assets are in the workbook.
+2. The game runs VBA macros. Allow them only if you trust the workbook
+   and your organization permits it.
+3. Click PLAY. Use the arrow keys to turn, or press M for mouse look.
+
+W A S D     Move                     Shift      Sprint
+LMB / Ctrl  Fire                     1 / 2      Pistol / shotgun
+E           Open door                Tab        Map and objective
+Esc         Pause                    Enter      Resume
+F           Sound                    F3         FPS counter
+
+Look for the gold keycard in Coolant. The barrels are harmless.
+Stay out of the green liquid on the floor.
+
+Guide and deck map
+https://github.com/0bYeb4t0r/hell-station-excel/blob/v1.0.0/README.md
+
+VBA
+https://github.com/0bYeb4t0r/hell-station-excel/tree/v1.0.0/src
+
+MIT + NO CLAUDE (MITNC-1.0)  •  LICENSE / LICENSE.ru.md
